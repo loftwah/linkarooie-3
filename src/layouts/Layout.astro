@@ -2,7 +2,7 @@
 // src/layouts/Layout.astro
 import '@fortawesome/fontawesome-free/css/all.min.css';
 import '../styles/global.css';
-import { ViewTransitions } from 'astro:transitions';
+import { ClientRouter } from 'astro:transitions';
 import { Image } from 'astro:assets';
 import defaultOgImage from '../assets/images/linkarooie_og.jpg';
 import icon from '../assets/images/icon.png';
@@ -75,7 +75,7 @@ const ogImageUrl = typeof ogImage === 'string' ? ogImage : ogImage.src;
       updateTheme();
     </script>
     
-    <ViewTransitions />
+    <ClientRouter />
   </head>
   <body class="min-h-screen flex flex-col bg-gray-100 dark:bg-gray-900 transition-colors duration-200">
     <header class="bg-gray-50 dark:bg-gray-800 shadow-md transition-colors duration-200 border-b border-gray-200 dark:border-gray-700">
