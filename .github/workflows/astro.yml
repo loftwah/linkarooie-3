@@ -25,6 +25,8 @@ jobs:
         uses: actions/checkout@v4
       - name: Install, build, and upload your site
         uses: withastro/action@v3
+        with:
+          node-version: "24"
         env:
           BASE_URL: ${{ secrets.BASE_URL }}
           POSTHOG_KEY: ${{ secrets.POSTHOG_KEY }}
